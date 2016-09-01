@@ -1,0 +1,2 @@
+- [ ] Implement methods for Buffer, typed arrays etc.
+- [ ] Implement methods for check instance.
