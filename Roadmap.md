@@ -7,7 +7,8 @@
        var assert = require('useful-assert');
 
        function foo(v) {
-         assert.or(assert.str, assert.num, v); // throws AssertionError, if v is not string or number
+         // throws AssertionError, if v is not string or number
+         assert.or(assert.str, assert.num, v);
        }
 ```
 - [ ] Implement assert.undefined. Example:
@@ -15,6 +16,8 @@
        var assert = require('useful-assert');
 
        function foo(v) {
-         assert.or(assert.str, assert.undef, v); // Check that v is string or undefined. In other case- throws AssertionError
+         // Check that v is string or undefined. In other case- throws AssertionError
+         assert.or(assert.str, assert.undef, v);
        }
 ```
+- [ ] Implement pretty print testing values in assertion error messages.
