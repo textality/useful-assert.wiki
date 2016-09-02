@@ -1,5 +1,6 @@
 - [ ] Implement methods for Buffer, typed arrays etc.
 - [ ] Implement methods for check instance.
+- [ ] WeakMap and WeakSet.
 - [ ] Implement "or" methods. Example:
 ```javascript
        var assert = require('useful-assert');
