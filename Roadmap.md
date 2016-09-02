@@ -20,4 +20,4 @@
          assert.or(assert.str, assert.undef, v);
        }
 ```
-- [ ] Implement pretty print testing values in assertion error messages.
+- [ ] Implement pretty print for tested values in assertions error messages.
