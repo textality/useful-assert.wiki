@@ -1,7 +1,7 @@
 - [ ] Implement methods for Buffer, typed arrays etc.
-- [ ] Implement methods for check instance.
+- [X] Implement isParent methods.
 - [ ] WeakMap and WeakSet.
-- [ ] Implement "true" method(true value evaluates like Python bool).
+- [X] Implement "true" method(true value evaluates like Python bool).
 - [ ] Implement "or" methods. Example:
 ```javascript
        var assert = require('useful-assert');
@@ -11,7 +11,7 @@
          assert.or(assert.str, assert.num, v);
        }
 ```
-- [ ] Implement assert.undefined. Example:
+- [X] Implement assert.undefined. Example:
 ```javascript
        var assert = require('useful-assert');
 
