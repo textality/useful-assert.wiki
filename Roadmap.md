@@ -1,5 +1,5 @@
 - [ ] Implement methods for Buffer, typed arrays etc.
-- [X] Implement isParent methods.
+- [X] Implement isParent method.
 - [ ] WeakMap and WeakSet.
 - [X] Implement "true" method(true value evaluates like Python bool).
 - [ ] Implement "or" methods. Example:
