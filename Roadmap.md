@@ -2,13 +2,13 @@
 - [X] Implement isParent method.
 - [ ] WeakMap and WeakSet.
 - [X] Implement "true" method(true value evaluates like Python bool).
-- [ ] Implement "or" methods. Example:
+- [X] Implement "any" methods. Example:
 ```javascript
        var assert = require('useful-assert');
 
        function foo(v) {
          // throws AssertionError, if v is not string or number
-         assert.or(assert.str, assert.num, v);
+         assert.any(assert.str, assert.num, v);
        }
 ```
 - [X] Implement assert.undefined. Example:
