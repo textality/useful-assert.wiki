@@ -21,3 +21,5 @@
        }
 ```
 - [ ] Implement pretty print for tested values in assertions error messages.
+- [ ] Implement assert.array.type method, that assert all elements of array have a certain type.  
+Also, there must be available "none" sub-method.
