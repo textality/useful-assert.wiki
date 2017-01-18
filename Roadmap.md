@@ -11,16 +11,16 @@
          assert.any(assert.str, assert.num, v);
        }
 ```
-- [X] Implement assert.undefined. Example:
+- [X] Implement methods for optional parameters. Example:
 ```javascript
        var assert = require('useful-assert');
 
        function foo(v) {
          // Check that v is string or undefined. In other case- throws AssertionError
-         assert.or(assert.str, assert.undef, v);
+         assert.ostr(assert.str, assert.undef, v);
        }
 ```
 - [ ] Implement pretty print for tested values in assertions error messages.
 - [ ] Implement assert.array.type method, that assert all elements of array have a certain type.  
 Also, there must be available "none" sub-method.
-- [ ] Implement assert.bool method.
+- [X ] Implement assert.bool method.
